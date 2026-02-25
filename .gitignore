@@ -1,0 +1,31 @@
+# Virtual environment
+env_TERRA/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Pytest
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PDFs (papers / personal docs)
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+
+# Gemini
+.gemini/

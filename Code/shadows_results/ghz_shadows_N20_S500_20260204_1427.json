@@ -1,0 +1,29 @@
+{
+    "meta": {
+        "timestamp": "20260204_1427",
+        "experiment": "GHZ Stabilizer Shadows"
+    },
+    "parameters": {
+        "QUBIT_COUNTS": [
+            20
+        ],
+        "NB_SHADOWS": 500,
+        "DEPTHS_L": [
+            5,
+            10,
+            15,
+            20,
+            25
+        ],
+        "BATCH_SIZE": 2
+    },
+    "results_data": {
+        "GHZ_N20": [
+            -3.8480055770874024,
+            -0.7100025844573974,
+            -0.1740020732879639,
+            0.003998096466064416,
+            0.05799814796447755
+        ]
+    }
+}
